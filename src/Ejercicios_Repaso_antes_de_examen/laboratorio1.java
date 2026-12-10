@@ -1,5 +1,5 @@
 package Ejercicios_Repaso_antes_de_examen;
-
+/*
 public class laboratorio1 {
 	public static void main(String[] args) {
 		//Scanner sc = new Scanner(System.in);
@@ -31,3 +31,4 @@ public class laboratorio1 {
 		System.out.printf("Nota maxima: %.2f%n", maxima);
 	}
 }
+*/
