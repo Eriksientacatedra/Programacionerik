@@ -44,7 +44,7 @@ public class Ej6_26 {
 				
 			}
 		return array;
-	} // FINAL nombrereverso //
+	} // FINAL nombrereverso2 //
 	
 	
 	
