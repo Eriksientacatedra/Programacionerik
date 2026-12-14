@@ -19,6 +19,13 @@ public class Ej6_26 {
 		Array1=nombrereverso(Array1);
 		
 		System.out.print("Resultado: "+Arrays.toString(Array1));
+		System.out.println("");
+		
+		String[] Array2 = {"Hola","Como","estas","?"};
+		
+		Array2=nombrereverso2(Array2);
+		System.out.print("Resultado 2: "+Arrays.toString(Array1));
+		
 		
 	} // FINAL MAIN //
 	
@@ -40,9 +47,12 @@ public class Ej6_26 {
 		//Segundo metodo con 1 solo array
 		String salvar = "";
 		
-			for(int i=array.length-1;i>=0;i--) {
-				
-			}
+			for(int pp = 0;pp<=array.length-1;pp++) {
+					salvar=array[pp];
+					array[pp]=array[(array.length-1)-pp];
+					array[(array.length-1)-pp]=salvar;
+				}
+
 		return array;
 	} // FINAL nombrereverso2 //
 	
