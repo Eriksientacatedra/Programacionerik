@@ -17,55 +17,15 @@ public class Ej6_35 {
 
 	public static void main(String[] args) {
 		//Arrays
-		int[] array1= new int[12]; // El array es de los posibles resultados de 0=2 al 10=12
-		int resultado;
+		int[] array1= new int[11]; // El array es de los posibles resultados de 0=2 al 10=12
+
 		
 		for(int i=0;i<=10000;i++) {
-			resultado=lanzamiento();
-			if( resultado == 2) {
-				array1[0]++;
-			}
-			else if( resultado == 3) {
-				array1[1]++;
-			}
-			else if( resultado == 4) {
-				array1[2]++;
-			}
-			else if( resultado == 5) {
-				array1[3]++;
-			}
-			else if( resultado == 6) {
-				array1[4]++;
-			}
-			else if( resultado == 7) {
-				array1[5]++;
-			}
-			else if( resultado == 8) {
-				array1[6]++;
-			} //Aqui
-			else if( resultado == 3) {
-				array1[1]++;
-			}
-			else if( resultado == 4) {
-				array1[2]++;
-			}
-			else if( resultado == 5) {
-				array1[3]++;
-			}
-			else if( resultado == 6) {
-				array1[4]++;
-			}
-			else if( resultado == 7) {
-				array1[5]++;
-			}
-			else if( resultado == 8) {
-				array1[6]++;
-			}
-			
-			
+			int suma=lanzamiento();
+			array1[suma-2]++;
 		}
 		
-		
+		pintar(array1);
 		
 		//System.out.print(Arrays.toString(array1));
 			
@@ -77,12 +37,21 @@ public class Ej6_35 {
 				int num1 = rand.nextInt(6)+1;
 				int num2 = rand.nextInt(6)+1;
 		
-			return num1+num2;
-				
+			return num1+num2;		
 	}
 	
-	public static void pintar() {
+	public static void pintar(int[] array) {
 		
+		for(int i=0;i<array.length;i++) {
+			System.out.print(""+(i+2)+": ");
+			for(int pp=0;array[i]>=100;pp++) {
+				if(array[i]>=100) {
+					System.out.print("*");
+					array[i]-=100;
+				}
+			}
+			System.out.println("");
+		}
 		
 	}
 	
